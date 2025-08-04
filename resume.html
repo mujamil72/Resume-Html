@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <style>
+        :root {
+            --primary-color: #3498db;
+            --secondary-color: #2c3e50;
+            --accent-color: #e74c3c;
+            --text-color: #333;
+            --light-gray: #f5f5f5;
+            --white: #ffffff;
+            --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: var(--font-main);
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--light-gray);
+            padding: 20px;
+        }
+        
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--white);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            display: flex;
+            flex-direction: column;
+            padding: 30px;
+            background-color: var(--secondary-color);
+            color: var(--white);
+        }
+        
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .header-bottom {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 1.2rem;
+            font-weight: 300;
+            opacity: 0.9;
+        }
+        
+        .contact-info {
+            text-align: right;
+        }
+        
+        .contact-item {
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+        }
+        
+        .contact-item i {
+            margin-left: 10px;
+        }
+        
+        .section {
+            padding: 25px 30px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .section:last-child {
+            border-bottom: none;
+        }
+        
+        .section-title {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .experience, .education {
+            margin-bottom: 20px;
+        }
+        
+        .experience-header, .education-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .experience-title, .education-degree {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .experience-company, .education-school {
+            font-style: italic;
+            color: var(--secondary-color);
+        }
+        
+        .experience-dates, .education-dates {
+            color: var(--accent-color);
+        }
+        
+        .experience-description, .education-description {
+            margin-top: 10px;
+        }
+        
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .skill {
+            background-color: var(--light-gray);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+        
+        .about-me p {
+            margin-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .header-top {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            .contact-info {
+                text-align: left;
+                margin-top: 15px;
+            }
+            
+            .contact-item {
+                justify-content: flex-start;
+            }
+            
+            .header-bottom {
+                flex-direction: column;
+            }
+            
+            .experience-header, .education-header {
+                flex-direction: column;
+            }
+            
+            .experience-dates, .education-dates {
+                margin-top: 5px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="resume-container">
+        <header class="header">
+            <div class="header-top">
+                <div>
+                    <h1 class="name">Sk.Mujamil</h1>
+                    <h2 class="title">Data Analyst</h2>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>shaikmujamil72@gmail.com.com</span>
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-item">
+                        <span>(123) 456-7890</span>
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-item">
+                        <span>linkedin.com/in/skmujamil72</span>
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div class="contact-item">
+                        <span>https://github.com/mujamil72</span>
+                        <i class="fab fa-github"></i>
+                    </div>
+                </div>
+            </div>
+        </header>
+        
+        <section class="section about-me">
+            <h2 class="section-title">About Me</h2>
+            <p>I have successfully completed both basic and intermediate level courses in Data Analysis, gaining hands-on experience with tools like Excel, SQL, Python (Pandas, NumPy, Matplotlib), and data visualization platforms such as Tableau/Power BI. These courses have equipped me with the ability to clean, analyze, and visualize datasets, draw meaningful insights, and build dashboards that effectively communicate data-driven stories. I'm now preparing to advance into more specialized areas such as machine learning and predictive analytics.
+
+.</p>
+        </section>
+        
+        <section class="section experience">
+            <h2 class="section-title">Work Experience</h2>
+            
+            <div class="experience">
+                <div class="experience-header">
+                    <div>
+                        <h3 class="experience-title">Data Scientist</h3>
+                        <div class="experience-company">Tech Solutions Inc.</div>
+                    </div>
+                    <div class="experience-dates">2025 - Present</div>
+                </div>
+                <div class="experience-description">
+                    <p>As a Data Analyst, I was responsible for collecting, cleaning, and analyzing large datasets to uncover actionable insights that supported business decision-making. I developed automated dashboards and visualizations using tools like Tableau and Power BI, created SQL queries to extract data from relational databases, and used Python libraries (Pandas, NumPy, Matplotlib) for statistical analysis and data preprocessing.</p>
+                </div>
+            </div>
+            
+            <div class="experience">
+                <div class="experience-header">
+                    <div>
+                        <h3 class="experience-title">Data Analyst</h3>
+                        <div class="experience-company">Digital Creative Agency</div>
+                    </div>
+                    <div class="experience-dates">2024 - 2025</div>
+                </div>
+                <div class="experience-description">
+                    <p>Developed and maintained WordPress and custom PHP applications for diverse clientele. Implemented responsive designs using CSS Grid and Flexbox. Optimized applications for performance and SEO.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section education">
+            <h2 class="section-title">Education</h2>
+            
+            <div class="education">
+                <div class="education-header">
+                    <div>
+                        <h3 class="education-degree">Bachelor of Science in Computer Science</h3>
+                        <div class="education-school">Vignan University</div>
+                    </div>
+                    <div class="education-dates">2023 - 2027</div>
+                </div>
+                <div class="education-description">
+                    <p>Specialized in Web Technologies. Minor Data Science. GPA: 7.3</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill">HTML5</div>
+                <div class="skill">CSS3/SASS</div>
+                <div class="skill">JavaScript</div>
+                <div class="skill">React</div>
+                <div class="skill">TypeScript</div>
+                <div class="skill">Node.js</div>
+                <div class="skill">Git</div>
+                <div class="skill">Responsive Design</div>
+                <div class="skill">Web Accessibility</div>
+                <div class="skill">REST APIs</div>
+                <div class="skill">UI/UX Principles</div>
+                <div class="skill">Agile Methodologies</div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
